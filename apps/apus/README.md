@@ -2,7 +2,7 @@
 
 Apus is an open-source, native macOS 15+ screenshot and screen recording app built with Rust and Native Shell (NSH). It lives quietly in the menu bar without Dock clutter and puts capture, annotation, offline OCR, scrolling screenshots, screen recording, and floating pins directly on top of your workspace.
 
-![Apus Recording Preview and Timeline Trim](preview0.png)
+![Apus Preferences](preview0.png)
 
 ## Highlights
 
@@ -14,8 +14,6 @@ Apus is an open-source, native macOS 15+ screenshot and screen recording app bui
 - **Smart Pin-to-Screen**: Borderless always-on-top reference windows with cursor-anchored zoom, opacity control, and direct in-pin OCR.
 - **Lean Memory Design**: Bounded image and preview caches, explicit cache eviction on window close, and debounced macOS heap reclamation.
 
-![Apus Preferences](preview1.png)
-
-![Apus Smart Pin](preview2.png)
+![Apus Recording Preview and Timeline Trim](preview1.png)
 
 Learn more on the [official website](https://apus.rivus.cc) or explore the [source repository](https://github.com/hengistchan/apus).
